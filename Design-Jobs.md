@@ -50,23 +50,29 @@
 Listed below are the five base classes as well as their specializations.
 
 * Survivalist - Plants/Gathers: wood, crops, fish and animals.
-    * Lumberjack - Higher yield from trees. 
-    * Farmer - Higher yield from crops. 
-    * Angler  - Higher yield from fish. 
-    * Rancher - Higher yield from animals.
+    * Lumberjack - Higher yield from trees, can wield gold/diamond axe, can chop wood in the wild (trees will fast decay and auto replant), can purchase wilds plots
+    * Farmer - Higher yield from crops, can wield gold/diamond hoe, can purchase farm plots
+    * Rancher - Higher yield from fish and animals, can wield gold/diamond axe.
 
-* Shaper - Crafts all simple items and building blocks/entities.
+* Shaper - Crafts all simple items and building blocks/entities.  
+Can create iron tools at lower levels, gold tools at higher levels  
+Cannot create diamond tools withotut specialisation  
     * Artisan - Crafts specialty building blocks/items/entities.
-    * Blacksmith - Crafts specialty tools, weapons and armor. 
-    * Occultist -Craft potions and enchants. 
+    * Toolsmith - Crafts gold/diamond tools. (inc. axe)
+	* Weapon - Crafts gold/diamond weapons (inc. axe), crossbows and shields.
+	* Armorer - Crafts gold/diamond armor. Can turn iron armor into chainmail armor.
+    * Occultist -Craft potions, enchantments and do repairs.
 
 * Mercenary - Can collect mob drops and receives combat bonuses based on level.
-    * Warrior - Increased damage with melee weapons. 
-    * Ranger - Increased damage with ranged weapons.
+    * Warrior - Increased damage with melee weapons, can wield gold/diamond axe/sword and gold/diamond armor
+    * Ranger - Increased damage with ranged weapons, can wear gold/diamond armor
     * Sentinel - Increased defense from armor and reduced durability loss.
 
-* Miner - Can collect basic stone blocks and low level ore.
-    * Prospector - Can mine specialty ores and gems.
-    * Quarrier - Can mine specialty stone, clay, etc.
-
-* Trader - Can place shopkeepers in a shop property. Increased cap on shopkeepers based on level.
+* Miner  
+Can collect basic stone blocks and low level ore.  
+Can only break non-ore blocks in the wild below Y=48  
+Higher level ores e.g. gold, diamond, have low yield  
+Stone blocks have low yield
+    * Prospector - Can mine specialty ores and gems without penalty. Can wield gold/diamond pickaxe and gold but NOT diamond shovel.
+    * Quarrier - Can mine specialty stone, clay, etc without penalty. Can wield gold/diamond pickaxe and gold but NOT diamond shovel.
+	* Builder - Can break blocks above Y=48 with NO YIELD, can place selective blocks in the wild (basic stones, woods, etc, for the purposes of paths, bridges, decorative structures like lamps). Can wield gold but NOT diamond pickaxe and axe. CAN wield gold/diamond shovel.
